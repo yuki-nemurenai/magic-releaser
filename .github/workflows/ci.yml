@@ -24,7 +24,7 @@ jobs:
         run: ./scripts/check-layering.sh
       - name: Test
         run: go test -race -cover ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: latest
       - uses: goreleaser/goreleaser-action@v7
